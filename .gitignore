@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.*
+*key*
+!*keyword*
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.ttf
+*.otf
+node_modules/
+out/
+.cache/
